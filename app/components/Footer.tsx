@@ -23,7 +23,7 @@ export default function Footer() {
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <a
-                        href="https://chrome.google.com/webstore"
+                        href="https://chromewebstore.google.com/detail/renderscope-ssr-vs-csr-vi/mofkdhhgajbankkidmhfffgggkmoglle"
                         className="w-full sm:w-auto h-14 px-8 rounded-full bg-slate-900 text-white flex items-center justify-center gap-3 font-medium hover:scale-105 transition-transform shadow-xl shadow-slate-900/10"
                     >
                         <Chrome size={20} className="text-emerald-400" /> Add to

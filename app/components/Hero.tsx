@@ -33,7 +33,7 @@ export default function Hero() {
                 </p>
                 <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
                     <a
-                        href="https://chrome.google.com/webstore"
+                        href="https://chromewebstore.google.com/detail/renderscope-ssr-vs-csr-vi/mofkdhhgajbankkidmhfffgggkmoglle"
                         target="_blank"
                         rel="noreferrer"
                         className="w-full sm:w-auto flex items-center justify-center gap-2.5 h-14 px-8 rounded-full bg-slate-900 text-white font-medium hover:bg-slate-800 transition-all shadow-xl shadow-slate-900/10 hover:-translate-y-1"
