@@ -1,5 +1,6 @@
-import { Chrome, Github } from "lucide-react";
+import { Github } from "lucide-react";
 import Link from "next/link";
+import DownloadButton from "./DownloadButton";
 import Logo from "./Logo";
 
 export default function Footer() {
@@ -22,13 +23,7 @@ export default function Footer() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <a
-                        href="https://chromewebstore.google.com/detail/renderscope-ssr-vs-csr-vi/mofkdhhgajbankkidmhfffgggkmoglle"
-                        className="w-full sm:w-auto h-14 px-8 rounded-full bg-slate-900 text-white flex items-center justify-center gap-3 font-medium hover:scale-105 transition-transform shadow-xl shadow-slate-900/10"
-                    >
-                        <Chrome size={20} className="text-emerald-400" /> Add to
-                        Chrome
-                    </a>
+                    <DownloadButton className="w-full sm:w-auto h-14 px-8 rounded-full bg-slate-900 text-white flex items-center justify-center gap-3 font-medium hover:scale-105 transition-transform shadow-xl shadow-slate-900/10" />
                     <a
                         href="https://github.com/dsouravcom/RenderScope"
                         className="w-full sm:w-auto h-14 px-8 rounded-full bg-white border border-slate-200 text-slate-900 flex items-center justify-center gap-3 font-medium hover:border-slate-300 transition-colors"

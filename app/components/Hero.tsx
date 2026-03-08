@@ -1,5 +1,6 @@
-import { Check, Chrome } from "lucide-react";
+import { Check } from "lucide-react";
 import BrowserMockup from "./BrowserMockup";
+import DownloadButton from "./DownloadButton";
 
 export default function Hero() {
     return (
@@ -32,15 +33,7 @@ export default function Hero() {
                     actually index.
                 </p>
                 <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
-                    <a
-                        href="https://chromewebstore.google.com/detail/renderscope-ssr-vs-csr-vi/mofkdhhgajbankkidmhfffgggkmoglle"
-                        target="_blank"
-                        rel="noreferrer"
-                        className="w-full sm:w-auto flex items-center justify-center gap-2.5 h-14 px-8 rounded-full bg-slate-900 text-white font-medium hover:bg-slate-800 transition-all shadow-xl shadow-slate-900/10 hover:-translate-y-1"
-                    >
-                        <Chrome size={20} className="text-emerald-400" />
-                        <span>Add to Chrome</span>
-                    </a>
+                    <DownloadButton className="w-full sm:w-auto flex items-center justify-center gap-2.5 h-14 px-8 rounded-full bg-slate-900 text-white font-medium hover:bg-slate-800 transition-all shadow-xl shadow-slate-900/10 hover:-translate-y-1" />
                     <a
                         href="#how-it-works"
                         className="w-full sm:w-auto flex items-center justify-center gap-2 h-14 px-8 rounded-full bg-white border border-slate-200 text-slate-700 font-medium hover:border-slate-300 hover:bg-slate-50 transition-all"

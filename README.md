@@ -1,36 +1,103 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="https://raw.githubusercontent.com/dsouravcom/RenderScope/main/public/icon/128.png" alt="RenderScope Logo" width="128" />
 
-## Getting Started
+  <h1>🔎 RenderScope</h1>
 
-First, run the development server:
+  <p>
+    <b>See exactly what bots and crawlers see.</b><br />
+    Your browser runs JavaScript instantly, hiding the truth. RenderScope reveals the raw server-side rendered content, so you can debug what search engines actually index.
+  </p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+  <p>
+    <a href="https://github.com/dsouravcom/RenderScope/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/dsouravcom/RenderScope/issues">Request Feature</a>
+  </p>
+</div>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🚀 Download & Install
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+RenderScope is available for your favorite browsers:
 
-## Learn More
+- **[Google Chrome Web Store](https://chromewebstore.google.com/detail/renderscope-ssr-vs-csr-vi/mofkdhhgajbankkidmhfffgggkmoglle)**
+- **[Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/renderscope-ssr-vs-csr-viewer)**
 
-To learn more about Next.js, take a look at the following resources:
+<br />
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## ✨ Features
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Raw HTML Inspection:** Easily toggle between client-side rendered (CSR) and server-side rendered (SSR) views.
+- **0ms Latency:** Instantaneous comparison without waiting for network requests or complicated devtools setup.
+- **Private by Default:** Everything happens in your browser. No trackers, no data collection.
+- **SEO Debugging:** See exactly what Googlebot, Bingbot, and other crawlers parse when they visit your pages.
 
-## Deploy on Vercel
+<br />
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Local Development (Landing Page)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This repository (`render-scope-landing`) contains the Next.js landing page for RenderScope.
+
+### Prerequisites
+
+- Node.js 18.17+
+- npm, yarn, pnpm, or bun
+
+### Run Locally
+
+1. Clone the repository:
+
+    ```bash
+    git clone https://github.com/dsouravcom/RenderScope.git
+    cd RenderScope/render-scope-landing
+    ```
+
+2. Install dependencies:
+
+    ```bash
+    npm install
+    # or yarn / pnpm install
+    ```
+
+3. Start the development server:
+
+    ```bash
+    npm run dev
+    ```
+
+4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+<br />
+
+## 🤝 Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+1. **Fork the Project**
+2. **Create your Feature Branch** (`git checkout -b feature/AmazingFeature`)
+3. **Commit your Changes** (`git commit -m 'Add some AmazingFeature'`)
+4. **Push to the Branch** (`git push origin feature/AmazingFeature`)
+5. **Open a Pull Request**
+
+Please refer to the open issues for beginner-friendly bugs and requested features.
+
+<br />
+
+## 💬 Support & Feedback
+
+If you have any questions, encounter a bug, or have a feature request:
+
+- **Open an issue** directly on [GitHub Issues](https://github.com/dsouravcom/RenderScope/issues).
+- Reach out on Twitter: [@souravdotdev](https://x.com/souravdotdev).
+- Review our [Support Page](https://renderscope.sourav.dev/support).
+
+<br />
+
+## 📜 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+---
+
+_Built with ❤️ by [Sourav Dutta](https://sourav.dev)._
